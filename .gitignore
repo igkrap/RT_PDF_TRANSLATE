@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Local translation runtime
+.venv-libretranslate/
+.libretranslate*.log
+
+# Generated translated page exports
+translated-pages/
+translations/
+exports/
+output/
+*_page-*.pdf
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Vite / local caches
+.vite/
+.cache/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
